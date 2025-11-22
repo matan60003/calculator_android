@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.6"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/textViewResult"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textSize="34sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonONE"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="funcNumButton"
+            android:text="1"
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/buttonTWO"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="funcNumButton"
+            android:text="2"
+            android:textSize="34sp"
+            tools:text="2" />
+
+        <Button
+            android:id="@+id/buttonTHREE"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="funcNumButton"
+            android:text="3"
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/multiButton"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="oppFunc"
+            android:text="X"
+            android:textSize="34sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonFOUR"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="funcNumButton"
+            android:text="4"
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/buttonFIVE"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:gravity="center"
+            android:onClick="funcNumButton"
+            android:text="5"
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/buttonSIX"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="funcNumButton"
+            android:text="6"
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/MINUSbutton"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="oppFunc"
+            android:text="-"
+            android:textSize="34sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonSEVEN"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="funcNumButton"
+            android:text="7"
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/buttonEIGHT"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="funcNumButton"
+            android:text="8"
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/buttonNINE"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="funcNumButton"
+            android:text="9"
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/PLUSbutton"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="oppFunc"
+            android:text="+"
+            android:textSize="34sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonZERO"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="funcNumButton"
+            android:text="0"
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/DOTbutton"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:text="."
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/devideButton"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="oppFunc"
+            android:text="/"
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/equalbutton"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/designnew"
+            android:onClick="equalFunc"
+            android:text="="
+            android:textSize="34sp" />
+    </LinearLayout>
+</LinearLayout>
